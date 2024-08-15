@@ -1,0 +1,58 @@
+<h1>Loja Virtual</h1>
+
+<h2>Descrição</h2>
+<p>A Loja Virtual é um sistema de gerenciamento de produtos desenvolvido em Java, projetado para facilitar o controle e a organização de um inventário de produtos. O sistema permite realizar operações essenciais como adicionar, listar, deletar e consultar produtos de forma eficiente. É uma solução prática para quem busca uma forma simples e organizada de gerenciar um catálogo de produtos.</p>
+
+<h2>Funcionalidades</h2>
+<ul>
+    <li><strong>Adicionar Produtos:</strong> Insira novos produtos no sistema com informações como nome e descrição.</li>
+    <li><strong>Listar Produtos:</strong> Visualize todos os produtos cadastrados, oferecendo uma visão geral do estoque disponível.</li>
+    <li><strong>Deletar Produtos por ID:</strong> Remova produtos específicos utilizando seu identificador único, garantindo um controle preciso do inventário.</li>
+    <li><strong>Selecionar Produto Específico:</strong> Consulte e visualize os detalhes de um produto específico baseado em seu ID.</li>
+</ul>
+
+<h2>Boas Práticas Implementadas</h2>
+<ul>
+    <li><strong>JavaDoc:</strong> Utilização de documentação JavaDoc para fornecer descrições claras e detalhadas sobre as classes e métodos, facilitando a manutenção e a compreensão do código.</li>
+    <li><strong>Tratamento de Exceções:</strong> Implementação de manejo adequado de erros para assegurar que o sistema seja robusto e confiável.</li>
+    <li><strong>Encapsulamento:</strong> Aplicação de encapsulamento para proteger e gerenciar o acesso aos dados e métodos dos produtos, promovendo a integridade do sistema.</li>
+    <li><strong>Organização com Pacotes:</strong> Estruturação do código em pacotes distintos para uma melhor organização e modularidade, tornando o projeto mais gerenciável e escalável.</li>
+</ul>
+
+<h2>Tecnologias Utilizadas</h2>
+<ul>
+    <li><strong>Java:</strong> Linguagem de programação utilizada para implementar a lógica do sistema.</li>
+    <li><strong>MySQL:</strong> Sistema de gerenciamento de banco de dados utilizado para armazenar e manipular as informações dos produtos.</li>
+</ul>
+
+<h2>Como Executar</h2>
+<h3>Configure o Banco de Dados:</h3>
+<ul>
+    <li>Configure o MySQL e crie um banco de dados chamado <code>loja_virtual</code>.</li>
+    <li>Verifique se a tabela <code>produtos</code> foi criada com os seguintes campos: <code>id</code>, <code>nome</code> e <code>descricao</code>.</li>
+    <pre><code>CREATE TABLE produtos (
+    id INT PRIMARY KEY,
+    nome VARCHAR(255),
+    descricao VARCHAR(255)
+);</code></pre>
+    <li>Adicione alguns produtos para teste:</li>
+    <pre><code>INSERT INTO produtos (id, nome, descricao) VALUES (2, 'Mouse', 'Mouse sem fio');
+INSERT INTO produtos (id, nome, descricao) VALUES (3, 'Playstation', 'Playstation 5');
+INSERT INTO produtos (id, nome, descricao) VALUES (5, 'Garrafa', 'Garrafa Plástica');</code></pre>
+</ul>
+
+<h3>Compile e Execute o Projeto:</h3>
+<ul>
+    <li>Utilize um IDE como IntelliJ IDEA ou Eclipse para abrir e executar o projeto.</li>
+    <li>Alternativamente, compile e execute o projeto via linha de comando:</li>
+    <pre><code>javac -cp .:mysql-connector-java-x.x.x.jar Main.java
+java -cp .:mysql-connector-java-x.x.x.jar Main</code></pre>
+</ul>
+
+<h3>Teste as Funcionalidades:</h3>
+<ul>
+    <li>Utilize a interface fornecida pelo sistema para adicionar, listar, deletar e consultar produtos.</li>
+</ul>
+
+<h3>Contribuição:</h3>
+<p>Contribuições são bem-vindas! Para contribuir, siga as diretrizes padrão para pull requests e issues.</p>
